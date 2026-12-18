@@ -6,5 +6,5 @@
       observer.unobserve(entry.target);
     }
   }, { threshold: 0.2 });
-  document.querySelectorAll('.card').forEach(card => observer.observe(card));
+  document.querySelectorAll('.band').forEach(card => observer.observe(card));
 })();
