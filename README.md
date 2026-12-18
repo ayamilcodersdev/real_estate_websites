@@ -1,17 +1,19 @@
 # Real Estate website gallery
 
+**[▶ Open the live Real Estate gallery](https://516hackers.github.io/real_estate_websites/)**
+
 ![Static HTML](https://img.shields.io/badge/stack-HTML%2C%20CSS%2C%20JS-0552df?style=flat-square) ![Independent concepts](https://img.shields.io/badge/scope-portfolio%20demo-0f3cb0?style=flat-square)
 
-[Portfolio dashboard](https://516hackers.github.io/website_portfolio/) · [Category gallery](https://516hackers.github.io/real_estate_websites/) · [Project guide](./zargham_real_estate/README.md)
+[Portfolio dashboard](https://516hackers.github.io/website_portfolio/) · [Project guide](./zargham_real_estate/README.md)
 
 > [!NOTE]
 > An independent Ayamil Coders portfolio example. This is not the organization's official website.
 
-## Project index
+## Live demo previews
 
 | Project | Purpose | Live preview |
 | --- | --- | --- |
-| Zargham Real Estate | Seven pages for residential and commercial discovery and a practical property checklist. | [View website](https://516hackers.github.io/real_estate_websites/zargham_real_estate/) |
+| Zargham Real Estate | Seven pages for residential and commercial discovery and a practical property checklist. | [Preview Zargham Real Estate](https://516hackers.github.io/real_estate_websites/zargham_real_estate/) |
 
 ## Browse and preview
 
