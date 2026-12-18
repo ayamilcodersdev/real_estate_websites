@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Unofficial portfolio demo.** This project is not an agency-owned website. It publishes no property listings, prices, approvals, booking flow, or lead collection.
 
-**Category:** Real estate · **Location:** Sadiqabad, Punjab · **Stack:** HTML, CSS, JavaScript · **Build tools:** None
+**Category:** Real estate · **Location:** Sadiqabad, Punjab · **Stack:** HTML, Tailwind CSS v4, JavaScript · **Runtime dependencies:** None
 
 ## Explore the demo
 
@@ -19,7 +19,7 @@
 
 ## Run locally
 
-1. Download or clone this directory. No dependencies or keys are needed.
+1. Download or clone this directory. Viewing the checked-in build needs no dependencies or keys.
 2. Open `index.html` directly, or run `python3 -m http.server 8000` from this folder.
 3. With the local server, open `http://localhost:8000/`.
 4. Use the navigation to move between the seven stand-alone pages. If JavaScript is disabled, all content, links, and navigation still work.
@@ -38,13 +38,23 @@
 ├── viewing-checklist.html    On-site checklist
 └── assets/
     ├── architecture.svg      Original decorative drawing
-    ├── site.css              Layout, theme, responsive rules
+    ├── tailwind.css          Editable stylesheet and Tailwind utilities
+    ├── site.css              Compiled stylesheet for static hosting
     └── site.js               Optional entrance animation
 ```
 
-Edit body copy in the relevant page. Edit color tokens at the top of `site.css`. The optional motion effects respect reduced-motion settings.
+Edit body copy in the relevant page. Edit color tokens and Tailwind utilities in `assets/tailwind.css`. The optional motion effects respect reduced-motion settings.
 
 </details>
+
+## Rebuild the CSS
+
+```sh
+npm ci
+npm run build:css
+```
+
+Tailwind is used only at build time. Commit the compiled stylesheet alongside changes to its source. Static hosting does not fetch Tailwind from a CDN or require Node.js.
 
 ## Sources and usage limits
 
