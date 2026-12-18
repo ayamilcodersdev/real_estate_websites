@@ -1,0 +1,55 @@
+# Zargham Real Estate · Sadiqabad
+
+> [!IMPORTANT]
+> **Unofficial portfolio demo.** This project is not an agency-owned website. It publishes no property listings, prices, approvals, booking flow, or lead collection.
+
+**Category:** Real estate · **Location:** Sadiqabad, Punjab · **Stack:** HTML, CSS, JavaScript · **Build tools:** None
+
+## Explore the demo
+
+| Page | What it covers |
+| :--- | :--- |
+| [Overview](index.html) | A local orientation and paths for residential or commercial research |
+| [Residential](residential.html) | Choosing criteria, visiting homes, and comparing shortlists |
+| [Commercial](commercial.html) | Matching space to operations and identifying checks before a decision |
+| [Property Journey](property-journey.html) | Six checkpoints from briefing to keeping a transaction record |
+| [About & Sources](about.html) | Public sources and the limits of the demo |
+| [Contact](contact.html) | Directory-listed office information and direct links to source profiles |
+
+## Run locally
+
+1. Download or clone this directory. No dependencies or keys are needed.
+2. Open `index.html` directly, or run `python3 -m http.server 8000` from this folder.
+3. With the local server, open `http://localhost:8000/`.
+4. Use the navigation to move between the six stand-alone pages. If JavaScript is disabled, all content, links, and navigation still work.
+
+<details>
+<summary><strong>File layout and editing notes</strong></summary>
+
+```text
+.
+├── index.html                Overview
+├── residential.html          Home-search guide
+├── commercial.html           Business-space guide
+├── property-journey.html     Research workflow
+├── about.html                Provenance
+├── contact.html              Directory links
+└── assets/
+    ├── architecture.svg      Original decorative drawing
+    ├── site.css              Layout, theme, responsive rules
+    └── site.js               Optional entrance animation
+```
+
+Edit body copy in the relevant page. Edit color tokens at the top of `site.css`. The optional motion effects respect reduced-motion settings.
+
+</details>
+
+## Sources and usage limits
+
+- [Zameen agency profile](https://www.zameen.com/agents/Sadiqabad/Zargham_Real_Estate-163088/): name, location and residential/commercial categories.
+- [Zamulk agency profile](https://live.zamulk.com/agent/zargham-real-estate-167): office reference and a direct route to its published directory contact.
+- The SVG is a generic illustration, not a depiction of agency premises. All page metadata uses noindex/nofollow for the demo. That is not an access control; use restricted hosting if preview visibility matters.
+
+**Suggested repository topics:** `real-estate` · `sadiqabad` · `static-site` · `vanilla-javascript` · `responsive-design` · `portfolio-demo`
+
+Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).
