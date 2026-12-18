@@ -11,7 +11,7 @@
 
 | Project | Purpose | Live preview |
 | --- | --- | --- |
-| Zargham Real Estate | Six pages for residential and commercial discovery and a practical property checklist. | [View website](https://516hackers.github.io/real_estate_websites/zargham_real_estate/) |
+| Zargham Real Estate | Seven pages for residential and commercial discovery and a practical property checklist. | [View website](https://516hackers.github.io/real_estate_websites/zargham_real_estate/) |
 
 ## Browse and preview
 
