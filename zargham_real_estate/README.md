@@ -14,6 +14,7 @@
 | [Commercial](commercial.html) | Matching space to operations and identifying checks before a decision |
 | [Property Journey](property-journey.html) | Six checkpoints from briefing to keeping a transaction record |
 | [About & Sources](about.html) | Public sources and the limits of the demo |
+| [Viewing Checklist](viewing-checklist.html) | Seven prompts for recording comparable notes during property visits |
 | [Contact](contact.html) | Directory-listed office information and direct links to source profiles |
 
 ## Run locally
@@ -21,7 +22,7 @@
 1. Download or clone this directory. No dependencies or keys are needed.
 2. Open `index.html` directly, or run `python3 -m http.server 8000` from this folder.
 3. With the local server, open `http://localhost:8000/`.
-4. Use the navigation to move between the six stand-alone pages. If JavaScript is disabled, all content, links, and navigation still work.
+4. Use the navigation to move between the seven stand-alone pages. If JavaScript is disabled, all content, links, and navigation still work.
 
 <details>
 <summary><strong>File layout and editing notes</strong></summary>
@@ -34,6 +35,7 @@
 ├── property-journey.html     Research workflow
 ├── about.html                Provenance
 ├── contact.html              Directory links
+├── viewing-checklist.html    On-site checklist
 └── assets/
     ├── architecture.svg      Original decorative drawing
     ├── site.css              Layout, theme, responsive rules
