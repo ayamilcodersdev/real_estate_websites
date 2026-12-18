@@ -15,3 +15,13 @@
 .band-copy h2{font:500 clamp(1.8rem,4.5vw,3.2rem)/1.1 Georgia,serif;margin:0 0 .65rem;letter-spacing:-.035em}
 .band-copy p{color:var(--muted);font-size:clamp(1rem,1.5vw,1.17rem);line-height:1.68;margin:0;max-width:62ch}
 @media(max-width:620px){.band,.band:nth-child(even){grid-template-columns:1fr;gap:1rem;padding:1.5rem;min-height:0;margin-bottom:1.2rem}.band .band-index,.band:nth-child(even) .band-index{grid-area:auto;display:flex;align-items:center;gap:.7rem;border:0;padding:0}.band:nth-child(even) .band-copy{grid-area:auto}.band-index strong{font:500 1.8rem/1 Georgia,serif}}
+
+/* Editorial chapter interiors */
+.band{align-items:start;min-height:0;padding-block:clamp(2.9rem,6vw,5rem);margin-bottom:clamp(1.6rem,3vw,2.5rem)}
+.band-copy>p{margin:0 0 1.1rem}.band-copy h2{margin-bottom:1.1rem}
+.chapter-notes{display:grid;grid-template-columns:1.25fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:1.65rem}
+.chapter-notes>div{background:#10241d;padding:1rem 1.1rem}
+.chapter-notes span{display:block;color:var(--sand);font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.45rem}
+.chapter-notes strong{font-size:1rem;line-height:1.45;display:block}
+.chapter-notes p{font-size:.93rem;line-height:1.5}
+@media(max-width:620px){.band{padding:1.55rem}.chapter-notes{grid-template-columns:1fr}}
