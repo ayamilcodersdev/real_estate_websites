@@ -25,3 +25,34 @@
 .chapter-notes strong{font-size:1rem;line-height:1.45;display:block}
 .chapter-notes p{font-size:.93rem;line-height:1.5}
 @media(max-width:620px){.band{padding:1.55rem}.chapter-notes{grid-template-columns:1fr}}
+
+/* Full-screen field guide */
+:root{--night:#191814;--olive:#25221e;--paper:#302a22;--ink:#f8efe0;--muted:#d7ccbd;--sand:#e9bc75;--line:#7b674e}
+.hero{min-height:min(76svh,780px);background:radial-gradient(ellipse at 77% 25%,#51402a,#251f19 66%);border-radius:0}
+.bands{width:100vw;margin-inline:calc((100% - 100vw)/2);overflow:clip}
+.bands .band,.bands .band:nth-child(even){width:100%;margin:0;display:grid;grid-template-columns:1fr;align-items:center;min-height:100svh;padding:clamp(4rem,8vw,8rem) 0;background:#f0e5d3;color:#241d17;border:0;border-top:1px solid #9a8465;}
+.bands .band:nth-child(even){background:#2a251e;color:#f8efe0}
+.bands .band:nth-child(3n){background:#dfc9a9;color:#241d17}
+.band-layout{width:min(1250px,calc(100% - clamp(2rem,12vw,10rem)));margin:auto;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(2rem,7vw,7rem);align-items:center}
+.bands .band:nth-child(even) .band-copy{grid-area:auto}
+.chapter-tag,.work figcaption{font:750 .75rem/1.25 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase;margin-bottom:1rem}
+.bands .band h2{font:500 clamp(2.4rem,5vw,5.3rem)/.99 Georgia,serif;letter-spacing:-.055em;margin:0 0 1.5rem}
+.bands .band p{color:inherit;font-size:clamp(1rem,1.45vw,1.2rem);line-height:1.68}
+.work{margin:0;background:#241f19;color:#f8efe0;border:1px solid #826b47;border-radius:0;overflow:hidden;min-width:0}
+.work figcaption{padding:1.25rem 1.75rem .4rem;color:#e9bc75;margin:0}
+.work dl{margin:0;padding:.5rem 1.75rem 1.6rem;display:grid;grid-template-columns:minmax(90px,.8fr) 1.3fr;gap:0}
+.work dt,.work dd{border-top:1px solid #6c5943;padding:.9rem .5rem;margin:0;line-height:1.5}
+.work dt{color:#e9bc75;font-weight:700}
+.work-plate{height:clamp(220px,29vw,430px);border-bottom:1px solid #826b47;background:radial-gradient(ellipse at 65% 40%,#645031,#241f19 70%) center/cover}
+.work-plate::after{content:'';display:block;width:100%;height:100%;background:url('architecture.svg') center/contain no-repeat;opacity:.86}
+.band:nth-child(2n) .work-plate{background:linear-gradient(35deg,#1d1915,#695231)}
+.band:nth-child(3n) .work-plate::after{transform:scaleX(-1)}
+.checkpoint{display:flex;gap:.75rem;margin:1rem 1.75rem 0;font-weight:750;align-items:start}
+.checkpoint input{accent-color:#e9bc75;width:1.25rem;height:1.25rem;flex:none}
+.work>p{margin:.7rem 1.75rem 1.5rem}
+.progress{padding:.8rem 1rem;border:1px solid var(--line);font-weight:700}
+@media(max-width:760px){.hero,.bands .band,.bands .band:nth-child(even){min-height:0}.bands .band,.bands .band:nth-child(even){padding-block:3.5rem}.band-layout{grid-template-columns:1fr;gap:1.7rem}.work-plate{height:clamp(185px,55vw,380px)}.work dl{padding-inline:.8rem}.work figcaption{padding-left:1rem}}
+main.shell{width:100%}
+main.shell>.hero,main.shell>.sectionhead,main.shell>.endlinks,main.shell>.progress{width:min(1220px,calc(100% - 48px));margin-inline:auto}
+.bands{width:100%;margin-inline:0}
+@media(max-width:620px){main.shell>.hero,main.shell>.sectionhead,main.shell>.endlinks,main.shell>.progress{width:calc(100% - 28px)}}
