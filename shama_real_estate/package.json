@@ -1,0 +1,1 @@
+{"name":"zargham-real-estate-concept","version":"1.0.0","private":true,"scripts":{"build:css":"tailwindcss -i ./assets/tailwind.css -o ./assets/site.css --minify"},"devDependencies":{"@tailwindcss/cli":"4.3.5","tailwindcss":"4.3.5"}}

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | Zargham Real Estate | Seven pages for residential and commercial discovery and a practical property checklist. | [Preview Zargham Real Estate](https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/) |
 
+| Shama Real Estate | Independent field guides and a local viewing checklist. | [Preview Shama Real Estate](https://ayamilcodersdev.github.io/real_estate_websites/shama_real_estate/) |
+
 ## Browse and preview
 
 1. Open the category gallery and choose **View website**.
@@ -29,6 +31,7 @@
 | `index.html` | Searchable category gallery |
 | `assets/` | Local gallery CSS and JavaScript |
 | `zargham_real_estate/` | Independent project site and source notes |
+| `shama_real_estate/` | Independent field guides and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
