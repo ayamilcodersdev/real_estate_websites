@@ -21,7 +21,7 @@
 3. Explore the seven pages. On mobile, open **Menu**, choose a page, or press Escape to dismiss it.
 
 ## Build and design
-Seven full-bleed sections on each page; Tailwind 4.3.5 compiled layout utilities and a dedicated editorial theme; original inline SVG drawing studies; native dialog and reduced-motion-aware scroll transitions. No external runtime dependencies.
+Seven full-bleed sections on each page; Tailwind 4.3.5 compiled layout utilities and a dedicated editorial theme; seven bespoke architectural plates, native dialog, active chapter progress, on-device note marking, and reduced-motion-aware architectural drawing transitions. No external runtime dependencies.
 
 ## Source
 [Public Zameen agency profile](https://www.zameen.com/agents/Sadiqabad/A_One_Estate-162100/) supplies the agency name, locality, and residential/commercial scope only. All fieldbook copy and drawings are original concept materials.
