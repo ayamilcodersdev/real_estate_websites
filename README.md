@@ -19,6 +19,7 @@
 | J Properties & Builders | An architecture fieldbook for comparing spaces and making useful viewing notes. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/j_properties_builders/) |
 | Global Estate Agency | An architectural viewing workbook for evaluating space and planning questions. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/global_estate_agency/) |
 | Ahmed Property Dealer | The Threshold Study: a seven-page editorial guide with an interactive viewing checklist. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/ahmed_property_dealer/) |
+| City Property Advisor | The City Ledger: seven editorial chapters and a private viewing worksheet. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/city_property_advisor/) |
 
 ## Browse and preview
 
@@ -37,6 +38,7 @@
 | `shama_real_estate/` | Independent field guides and source notes |
 | `a_one_estate/` | Property fieldbook and source notes |
 | `ahmed_property_dealer/` | The Threshold Study and private viewing checklist |
+| `city_property_advisor/` | The City Ledger and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
