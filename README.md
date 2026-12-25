@@ -20,6 +20,7 @@
 | Global Estate Agency | An architectural viewing workbook for evaluating space and planning questions. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/global_estate_agency/) |
 | Ahmed Property Dealer | The Threshold Study: a seven-page editorial guide with an interactive viewing checklist. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/ahmed_property_dealer/) |
 | City Property Advisor | The City Ledger: seven editorial chapters and a private viewing worksheet. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/city_property_advisor/) |
+| Rana Javed Property Dealer | Plot Notes: seven editorial chapters on land, access, evidence and private visit preparation. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/rana_javed_property_dealer/) |
 
 ## Browse and preview
 
@@ -39,6 +40,7 @@
 | `a_one_estate/` | Property fieldbook and source notes |
 | `ahmed_property_dealer/` | The Threshold Study and private viewing checklist |
 | `city_property_advisor/` | The City Ledger and source notes |
+| `rana_javed_property_dealer/` | Plot Notes and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
