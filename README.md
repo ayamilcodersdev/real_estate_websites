@@ -23,6 +23,7 @@
 | Rana Javed Property Dealer | Plot Notes: seven editorial chapters on land, access, evidence and private visit preparation. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/rana_javed_property_dealer/) |
 | Zikriya Estate Agency | Before the Viewing: seven field-notebook chapters and a private preparation checklist. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/zikriya_estate_agency/) |
 | Mian Akhtar Estate Agency | Viewing Grid: seven editorial observation guides and a private two-option comparison worksheet. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/mian_akhtar_estate_agency/) |
+| Al Noor Real Estate | Compare Before You Commit: seven original viewing guides and a private printable comparison worksheet. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/al_noor_real_estate/) |
 
 ## Browse and preview
 
@@ -45,6 +46,7 @@
 | `rana_javed_property_dealer/` | Plot Notes and source notes |
 | `zikriya_estate_agency/` | Before the Viewing and source notes |
 | `mian_akhtar_estate_agency/` | Viewing Grid, private comparison worksheet and source notes |
+| `al_noor_real_estate/` | Compare Before You Commit, printable worksheet and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
