@@ -23,7 +23,7 @@ An independent Sadiqabad real estate design concept by Ayamil Coders, not affili
 
 ## Run locally
 
-From the repository root, run `python -m http.server 8000` and open `http://localhost:8000/rose_property_dealers/`. The seven pages have seven full-width sections each. Local Tailwind layout utilities, accessible native dialog, original SVG diagrams, reduced-motion and no-JavaScript fallbacks. No server or analytics.
+From the repository root, run `python -m http.server 8000` and open `http://localhost:8000/rose_property_dealers/`. The seven pages have seven full-width sections each. Local compiled Tailwind 4.3.5 layout utilities, accessible native dialog, original SVG diagrams, reduced-motion and no-JavaScript fallbacks. No server or analytics.
 
 ## Source
 
