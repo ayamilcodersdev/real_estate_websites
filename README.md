@@ -25,6 +25,7 @@
 | Mian Akhtar Estate Agency | Viewing Grid: seven editorial observation guides and a private two-option comparison worksheet. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/mian_akhtar_estate_agency/) |
 | Al Noor Real Estate | Compare Before You Commit: seven original viewing guides and a private printable comparison worksheet. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/al_noor_real_estate/) |
 | Rose Property Dealers | Visit Sequence, seven viewing chapters and an offline reorderable checklist. | [Preview Rose Property Dealers](https://ayamilcodersdev.github.io/real_estate_websites/rose_property_dealers/) |
+| Universal Property Link | The Viewing Compass, seven editorial field notes with local preference weighting. | [Preview Universal Property Link](https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/) |
 
 ## Browse and preview
 
@@ -49,6 +50,7 @@
 | `mian_akhtar_estate_agency/` | Viewing Grid, private comparison worksheet and source notes |
 | `al_noor_real_estate/` | Compare Before You Commit, printable worksheet and source notes |
 | `rose_property_dealers/` | Visit Sequence and printable private planner |
+| `universal_property_link/` | Viewing compass, local priority tool and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
