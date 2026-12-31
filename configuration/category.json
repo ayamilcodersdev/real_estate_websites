@@ -1,0 +1,92 @@
+{
+  "repository": "real_estate_websites",
+  "category": "Real Estate",
+  "count": 14,
+  "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
+  "projects": [
+    {
+      "name": "Zargham Real Estate",
+      "folder": "zargham_real_estate",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/",
+      "description": "Compare residential and commercial spaces and use a checklist to prepare for a property viewing."
+    },
+    {
+      "name": "Shama Real Estate",
+      "folder": "shama_real_estate",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/shama_real_estate/",
+      "description": "Explore properties, plan a viewing and see what to verify during the visit."
+    },
+    {
+      "name": "A One Estate",
+      "folder": "a_one_estate",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/a_one_estate/",
+      "description": "Practical viewing guides cover both homes and commercial properties."
+    },
+    {
+      "name": "J Properties & Builders",
+      "folder": "j_properties_builders",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/j_properties_builders/",
+      "description": "An architecture fieldbook for comparing spaces and making useful viewing notes."
+    },
+    {
+      "name": "Global Estate Agency",
+      "folder": "global_estate_agency",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/global_estate_agency/",
+      "description": "An architectural viewing workbook for evaluating space and planning questions."
+    },
+    {
+      "name": "Ahmed Property Dealer",
+      "folder": "ahmed_property_dealer",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/ahmed_property_dealer/",
+      "description": "The Threshold Study: an architectural workbook for residential, commercial, rental and viewing comparisons."
+    },
+    {
+      "name": "City Property Advisor",
+      "folder": "city_property_advisor",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/city_property_advisor/",
+      "description": "The City Ledger: an editorial property viewing and question-planning workbook."
+    },
+    {
+      "name": "Rana Javed Property Dealer",
+      "folder": "rana_javed_property_dealer",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/rana_javed_property_dealer/",
+      "description": "Plot Notes: a practical residential and commercial land, evidence and visit preparation guide."
+    },
+    {
+      "name": "Zikriya Estate Agency",
+      "folder": "zikriya_estate_agency",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/zikriya_estate_agency/",
+      "description": "Before the Viewing: an independent property observation, visit planning and private preparation notebook."
+    },
+    {
+      "name": "Mian Akhtar Estate Agency",
+      "folder": "mian_akhtar_estate_agency",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/mian_akhtar_estate_agency/",
+      "description": "Viewing Grid: seven architectural editorial pages and a private two-option viewing worksheet."
+    },
+    {
+      "name": "Al Noor Real Estate",
+      "folder": "al_noor_real_estate",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/al_noor_real_estate/",
+      "description": "Compare Before You Commit: seven editorial property-viewing guides and a private printable two-option comparison worksheet."
+    },
+    {
+      "name": "Rose Property Dealers",
+      "folder": "rose_property_dealers",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/rose_property_dealers/",
+      "description": "Visit Sequence: seven architectural fieldbook chapters and a private printable reorderable viewing agenda."
+    },
+    {
+      "name": "Universal Property Link",
+      "folder": "universal_property_link",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/",
+      "description": "The Viewing Compass: seven property-viewing chapters and a private ranked-priority worksheet."
+    },
+    {
+      "name": "Al Raheem Property Advisor",
+      "folder": "al_raheem_property_advisor",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/",
+      "description": "The Parcel Atlas: seven architectural observation chapters and a private evidence board."
+    }
+  ]
+}
