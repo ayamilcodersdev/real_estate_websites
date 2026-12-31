@@ -27,6 +27,8 @@
 | Rose Property Dealers | Visit Sequence, seven viewing chapters and an offline reorderable checklist. | [Preview Rose Property Dealers](https://ayamilcodersdev.github.io/real_estate_websites/rose_property_dealers/) |
 | Universal Property Link | The Viewing Compass, seven editorial field notes with local preference weighting. | [Preview Universal Property Link](https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/) |
 
+| Al Raheem Property Advisor | The Parcel Atlas: seven original architectural observation chapters and a private evidence board. | [Preview Al Raheem Property Advisor](https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/) |
+
 ## Browse and preview
 
 1. Open the category gallery and choose **View website**.
@@ -51,6 +53,7 @@
 | `al_noor_real_estate/` | Compare Before You Commit, printable worksheet and source notes |
 | `rose_property_dealers/` | Visit Sequence and printable private planner |
 | `universal_property_link/` | Viewing compass, local priority tool and source notes |
+| `al_raheem_property_advisor/` | The Parcel Atlas, browser-local evidence board and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
