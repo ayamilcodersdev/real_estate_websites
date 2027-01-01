@@ -26,8 +26,8 @@
 | Al Noor Real Estate | Compare Before You Commit: seven original viewing guides and a private printable comparison worksheet. | [Open live website](https://ayamilcodersdev.github.io/real_estate_websites/al_noor_real_estate/) |
 | Rose Property Dealers | Visit Sequence, seven viewing chapters and an offline reorderable checklist. | [Preview Rose Property Dealers](https://ayamilcodersdev.github.io/real_estate_websites/rose_property_dealers/) |
 | Universal Property Link | The Viewing Compass, seven editorial field notes with local preference weighting. | [Preview Universal Property Link](https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/) |
-
 | Al Raheem Property Advisor | The Parcel Atlas: seven original architectural observation chapters and a private evidence board. | [Preview Al Raheem Property Advisor](https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/) |
+| Friends Property Advisor | Second Look: seven architectural observation chapters and a private, printable viewing-debrief question sheet. | [Preview Friends Property Advisor](https://ayamilcodersdev.github.io/real_estate_websites/friends_property_advisor/) |
 
 ## Browse and preview
 
@@ -54,6 +54,7 @@
 | `rose_property_dealers/` | Visit Sequence and printable private planner |
 | `universal_property_link/` | Viewing compass, local priority tool and source notes |
 | `al_raheem_property_advisor/` | The Parcel Atlas, browser-local evidence board and source notes |
+| `friends_property_advisor/` | Second Look, private viewing-debrief worksheet and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting

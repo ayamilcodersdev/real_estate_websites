@@ -1,7 +1,7 @@
 {
   "repository": "real_estate_websites",
   "category": "Real Estate",
-  "count": 14,
+  "count": 15,
   "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
   "projects": [
     {
@@ -87,6 +87,12 @@
       "folder": "al_raheem_property_advisor",
       "preview": "https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/",
       "description": "The Parcel Atlas: seven architectural observation chapters and a private evidence board."
+    },
+    {
+      "name": "Friends Property Advisor",
+      "folder": "friends_property_advisor",
+      "preview": "https://ayamilcodersdev.github.io/real_estate_websites/friends_property_advisor/",
+      "description": "Second Look: seven architectural observation chapters and a private, printable viewing-debrief question sheet."
     }
   ]
 }
