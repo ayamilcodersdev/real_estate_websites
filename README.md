@@ -28,6 +28,7 @@
 | Universal Property Link | The Viewing Compass, seven editorial field notes with local preference weighting. | [Preview Universal Property Link](https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/) |
 | Al Raheem Property Advisor | The Parcel Atlas: seven original architectural observation chapters and a private evidence board. | [Preview Al Raheem Property Advisor](https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/) |
 | Friends Property Advisor | Second Look: seven architectural observation chapters and a private, printable viewing-debrief question sheet. | [Preview Friends Property Advisor](https://ayamilcodersdev.github.io/real_estate_websites/friends_property_advisor/) |
+| Arham Property Advisor | The Everyday Address: seven architectural field-guide chapters and a private local viewing diary for everyday routines. | [Preview Arham Property Advisor](https://ayamilcodersdev.github.io/real_estate_websites/arham_property_advisor/) |
 
 ## Browse and preview
 
@@ -55,6 +56,7 @@
 | `universal_property_link/` | Viewing compass, local priority tool and source notes |
 | `al_raheem_property_advisor/` | The Parcel Atlas, browser-local evidence board and source notes |
 | `friends_property_advisor/` | Second Look, private viewing-debrief worksheet and source notes |
+| `arham_property_advisor/` | The Everyday Address: architectural guides, viewing diary and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
